@@ -16,7 +16,7 @@ function Declined() {
                 </p>
 
                 <span className="chapter-subtitle">
-                    PRENDS SOIN DE TOI ❤️
+                    PRENDS SOIN DE TOI ❤️ ET JE T'AIME 💘
                 </span>
             </div>
         </section>
