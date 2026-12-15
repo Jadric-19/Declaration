@@ -14,10 +14,11 @@ function FinalReveal() {
 
                 <h1>Alors, enchanté !</h1>
 
+
                 <p className="story-text">
-                    Celui qui a imaginé cette petite histoire,
-                    et qui aimerait apprendre à te connaître,
-                    s'appelle...
+                    Parce qu'au fond, une déclaration comme celle-ci
+                    ne pouvait être adressée à n'importe qui.
+                    Et cette personne, c'est toi...
                 </p>
 
                 <h2 className="revealed-name">
