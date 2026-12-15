@@ -1,7 +1,7 @@
 
 const personalization = {
-    authorName: "Rovatiana AN",
-    contactUrl: "https://facebook.com/rovatiana%an"
+    authorName: "Mihary Kanto",
+    contactUrl: "https://facebook.com/Mihary%Kanto"
 };
 
 export default personalization;

@@ -30,6 +30,11 @@ function FinalReveal() {
                     est le début d'une belle connaissance.
                 </p>
 
+                <p className="story-text">
+                    Fais une publication avec "Me Too!!" et je repondrais de même
+                    en commentaire.
+                </p>
+
                 {personalization.contactUrl && (
                     <a
                         className="contact-button"
